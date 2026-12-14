@@ -85,8 +85,6 @@
 </p>
 
 
-<h2 align="center">📈 GitHub Contribution Graph</h2>
-
 
 <h2 align="center">📈 GitHub Contribution Activity</h2>
 
