@@ -33,6 +33,17 @@
 - Hospital Patient Analysis Dashboard
 - Sales Data Analysis
 
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=vishalmaurya2103&show_icons=true&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishalmaurya2103&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
 ### 🌐 Connect With Me
 
 - GitHub: [https://github.com/vishalmaurya2103](https://github.com/vishalmaurya2103)
