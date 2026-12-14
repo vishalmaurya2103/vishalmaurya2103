@@ -87,9 +87,13 @@
 
 <h2 align="center">📈 GitHub Contribution Graph</h2>
 
+
+<h2 align="center">📈 GitHub Contribution Activity</h2>
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vishalmaurya2103&theme=tokyo-night&hide_border=true" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vishalmaurya2103&theme=tokyonight" width="100%" />
 </p>
+
 
 ### 🌐 Connect With Me
 
