@@ -44,6 +44,12 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishalmaurya2103&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
+<h2 align="center">🔥 GitHub Contribution Streak</h2>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=vishalmaurya2103&theme=tokyonight&hide_border=true" />
+</p>
+
 ### 🌐 Connect With Me
 
 - GitHub: [https://github.com/vishalmaurya2103](https://github.com/vishalmaurya2103)
