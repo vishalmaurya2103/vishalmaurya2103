@@ -119,3 +119,14 @@
 
 ⭐ Thanks for visiting my profile!
 
+
+<h2 align="center">✨ Thanks for Visiting My Profile! ✨</h2>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" />
+</p>
+
+<p align="center">
+  💙 Keep Learning | Keep Building | Keep Growing 🚀
+</p>
+
