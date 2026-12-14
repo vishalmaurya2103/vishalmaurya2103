@@ -28,10 +28,11 @@
 - **Tools:** Git, GitHub, VsCode
 
 
+
 <h2 align="center">🛠️ Languages and Tools</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode,html,css,js" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,jupyter,html,css,git,github,vscode" />
 </p>
 
 <p align="center">
@@ -40,6 +41,7 @@
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
 </p>
+
 
 ### 📂 Featured Projects
 
