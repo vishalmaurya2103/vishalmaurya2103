@@ -69,6 +69,21 @@
   <img src="https://streak-stats.demolab.com?user=vishalmaurya2103&theme=tokyonight&hide_border=true" />
 </p>
 
+
+<h2 align="center">👨‍💻 LeetCode Progress</h2>
+
+<p align="center">
+  <a href="https://leetcode.com/u/vuVJik0eS3/">
+    <img src="https://leetcard.jacoblin.cool/vuVJik0eS3?theme=tokyonight&ext=heatmap" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/vuVJik0eS3/">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode" />
+  </a>
+</p>
+
 ### 🌐 Connect With Me
 
 - GitHub: [https://github.com/vishalmaurya2103](https://github.com/vishalmaurya2103)
