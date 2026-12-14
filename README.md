@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi 👋, I'm Vishal Maurya
 
-<!--
-**vishalmaurya2103/vishalmaurya2103** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Python Developer | CSE (AI) Student
 
-Here are some ideas to get you started:
+🎓 B.Tech Computer Science & Engineering (Artificial Intelligence) student at KIET Group of Institutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Passionate about Data Analytics, Python Programming and Problem Solving.
+
+### 🚀 About Me
+
+- 🔭 Currently working on Data Analytics and Python projects.
+- 🌱 Learning SQL, Python, Power BI and Data Structures & Algorithms.
+- 📊 Interested in transforming raw data into meaningful insights.
+- 💡 Practicing coding problems on LeetCode and GeeksforGeeks.
+- 🎯 Goal: To become a skilled Data Analyst.
+
+### 🛠️ Skills & Technologies
+
+- **Languages:** Python, SQL
+- **Data Analysis:** Pandas, NumPy
+- **Visualization:** Power BI, Matplotlib, Seaborn
+- **Database:** MySQL
+- **Tools:** Git, GitHub, VsCode
+
+### 📂 Featured Projects
+
+- Netflix Data Analysis
+- Hospital Patient Analysis Dashboard
+- Sales Data Analysis
+
+### 🌐 Connect With Me
+
+- GitHub: [https://github.com/vishalmaurya2103](https://github.com/vishalmaurya2103)
+- LinkedIn: [https://www.linkedin.com/in/vishal-maurya-510b1a262/](https://www.linkedin.com/in/vishal-maurya-510b1a262/)
+- LeetCode: https://leetcode.com/u/vuVJik0eS3/
+- GeeksforGeeks: https://www.geeksforgeeks.org/profile/vm213?tab=activity
+- CodeChef: https://www.codechef.com/users/charm_feat_45
+
+---
+
+⭐ Thanks for visiting my profile!
+
