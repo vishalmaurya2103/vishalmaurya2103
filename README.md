@@ -84,6 +84,13 @@
   </a>
 </p>
 
+
+<h2 align="center">📈 GitHub Contribution Graph</h2>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vishalmaurya2103&theme=tokyo-night&hide_border=true" width="100%" />
+</p>
+
 ### 🌐 Connect With Me
 
 - GitHub: [https://github.com/vishalmaurya2103](https://github.com/vishalmaurya2103)
