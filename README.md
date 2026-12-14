@@ -27,6 +27,20 @@
 - **Database:** MySQL
 - **Tools:** Git, GitHub, VsCode
 
+
+<h2 align="center">🛠️ Languages and Tools</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode,html,css,js" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Power_BI-F1C40F?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
+</p>
+
 ### 📂 Featured Projects
 
 - Netflix Data Analysis
