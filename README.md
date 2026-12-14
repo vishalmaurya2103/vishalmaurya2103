@@ -29,10 +29,13 @@
 
 
 
+
 <h2 align="center">🛠️ Languages and Tools</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,jupyter,html,css,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,html,css,git,github,vscode" />
+  <br/>
+  <img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
 </p>
 
 <p align="center">
