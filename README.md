@@ -5,6 +5,20 @@
 
 # Hi 👋, I'm Vishal Maurya
 
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=vishalmaurya2103&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+</p>
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/vishal-maurya-510b1a262/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://leetcode.com/u/vuVJik0eS3/">
+    <img src="https://img.shields.io/badge/LeetCode-Follow-orange?style=for-the-badge&logo=leetcode" />
+  </a>
+</p>
+
 ### Aspiring Data Analyst | Python Developer | CSE (AI) Student
 
 🎓 B.Tech Computer Science & Engineering (Artificial Intelligence) student at KIET Group of Institutions.
