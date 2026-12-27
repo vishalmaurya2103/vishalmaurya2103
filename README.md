@@ -29,17 +29,6 @@
   </a>
 </p>
 
-<!-- ================= ABOUT ME ================= -->
-
-## 🙋‍♂️ About Me
-
-- 🎓 B.Tech Computer Science (Artificial Intelligence) student.
-- 📊 Interested in Data Analytics and Data Visualization.
-- 🐍 Learning Python and SQL.
-- 📈 Working with Power BI, Pandas and NumPy.
-- 💻 Practicing Data Structures and Algorithms.
-- 🚀 Building projects and improving problem-solving skills.
-- 🎯 Aspiring Data Analyst.
 
 <!-- ================= SKILLS ================= -->
 
@@ -65,29 +54,26 @@
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
 </p>
 
-<!-- ================= PROJECTS ================= -->
 
-## 📂 Featured Projects
-
-- 📺 **Netflix Data Analysis** – Analyzed Netflix content using Python, Pandas and Matplotlib.
-- 🏥 **Hospital Patient Analysis Dashboard** – Analyzed patient data using SQL and Power BI.
 
 <!-- ================= GITHUB STATS ================= -->
+
 
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vishalmaurya2103&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishalmaurya2103&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=vishalmaurya2103&show_icons=true&theme=tokyonight&hide_border=true"
+    height="180"
+    alt="GitHub Stats"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=vishalmaurya2103&layout=compact&theme=tokyonight&hide_border=true"
+    height="180"
+    alt="Top Languages"
+  />
 </p>
 
-<!-- ================= STREAK ================= -->
-
-<h2 align="center">🔥 GitHub Contribution Streak</h2>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=vishalmaurya2103&theme=tokyonight&hide_border=true" />
-</p>
 
 <!-- ================= CONTRIBUTIONS ================= -->
 
