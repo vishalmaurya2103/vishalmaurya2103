@@ -19,12 +19,6 @@
   </a>
 </p>
 
-### Aspiring Data Analyst | Python Developer | CSE (AI) Student
-
-🎓 B.Tech Computer Science & Engineering (Artificial Intelligence) student at KIET Group of Institutions.
-
-💻 Passionate about Data Analytics, Python Programming and Problem Solving.
-
 
 ### 🛠️ Skills & Technologies
 
