@@ -25,13 +25,6 @@
 
 💻 Passionate about Data Analytics, Python Programming and Problem Solving.
 
-### 🚀 About Me
-
-- 🔭 Currently working on Data Analytics and Python projects.
-- 🌱 Learning SQL, Python, Power BI and Data Structures & Algorithms.
-- 📊 Interested in transforming raw data into meaningful insights.
-- 💡 Practicing coding problems on LeetCode and GeeksforGeeks.
-- 🎯 Goal: To become a skilled Data Analyst.
 
 ### 🛠️ Skills & Technologies
 
@@ -60,11 +53,6 @@
 </p>
 
 
-### 📂 Featured Projects
-
-- Netflix Data Analysis
-- Hospital Patient Analysis Dashboard
-- Sales Data Analysis
 
 
 <h2 align="center">📊 GitHub Statistics</h2>
